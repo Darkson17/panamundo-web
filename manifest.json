@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.06-1"
+    "version": "2026.12.08-1"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -158,6 +158,13 @@
       "url": "https://cdn.modrinth.com/data/FQgc8dib/versions/2k3GCxEt/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
       "sha512": "69495235948a9786b6c99eac06cf2a406f478b4425f08699b205da667a3a8a7f9cd3e7ac643199a01487d3a7319b275e014d2a81885008845d2ec798664620f0",
       "size": 167853,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
+      "size": 28289212,
       "source": "modrinth"
     },
     {
@@ -1848,13 +1855,6 @@
       "source": "modrinth"
     },
     {
-      "path": "mods/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/Yg1VT27P/versions/9J41S04O/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
-      "sha512": "8f0c1f45d5c0bbbf64bbf2860b9d962ff8c362ee515bfaf2149a668ecb891014a319c25c514304c33397224c8dc1aa7071465272b3da7e9b084f516c01679855",
-      "size": 180915,
-      "source": "modrinth"
-    },
-    {
       "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.4.12.jar",
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/xhIsCIPl/sound-physics-remastered-neoforge-1.21.1-1.4.12.jar",
       "sha512": "66f2733fad94ce67223e8a5dc711a8e5bf3bd1a919399e0c86b68f973f0c03a0a2c1f81cb15f7dc88d3caa3485fc5fd4465ccaa63ccc06f612e14f2e58932e78",
@@ -2201,8 +2201,8 @@
   "extras": [
     {
       "url": "extras/config.zip",
-      "sha512": "b51a0d8fffbc034526202f8d531a8a71edc3f7499445b67e33be203300fe1dc9e50e71e485c30e3782492c76ce2f6bffa8c24eb3bcdebc4900db2c92bc0926f6",
-      "size": 32971846,
+      "sha512": "64f3e0abcfe293596eca31a7208e3de232a238a5f3439086a00cb0ad194cf1e2ad81ac816b5dfd9bbe9f97802274b3caf41586c3c8bad672cc22d4fe7b312cf5",
+      "size": 32971842,
       "dest": ".",
       "mode": "always"
     },
@@ -2215,6 +2215,10 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-08",
+      "text": "Arreglo del menú de Gráficos y Distant Horizons: Quitamos sodiumoptionsmodcompat, que cerraba el juego al abrir Opciones > Gráficos. Añadimos Distant Horizons (paisaje lejano) con distancia moderada; se puede ajustar desde su botón en Opciones."
+    },
     {
       "date": "2026-12-07",
       "text": "v0.3.0: Arranque rápido, pantalla de carga, JUGAR renovado, ventana ajustable, cuentas guardadas, más imágenes y actualización rápida."
