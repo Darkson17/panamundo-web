@@ -1,11 +1,11 @@
 {
-  "version": "0.3.5",
-  "notes": "Panamundo 0.3.5",
+  "version": "0.3.6",
+  "notes": "Panamundo 0.3.6",
   "windows": {
-    "version": "0.3.5",
-    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.3.5/Panamundo-Setup-0.3.5.exe",
-    "sha256": "d80430d73be670f6a749a247d6110f1af4be1db9f51e17f28cd5865e7a09a2d9",
-    "size": 24088231,
+    "version": "0.3.6",
+    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.3.6/Panamundo-Setup-0.3.6.exe",
+    "sha256": "9a970db80f4e0fd4be10ef25de8e99b4f63e051985f6620d66ccfaa494e1c44f",
+    "size": 24083039,
     "full_required": true
   }
 }
