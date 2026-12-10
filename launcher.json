@@ -7,5 +7,12 @@
     "sha256": "b3fc89fd25e7e5c10580108adbc7fadb235594f963b272c73eba52fd88dcd78d",
     "size": 24100879,
     "full_required": true
+  },
+  "linux": {
+    "version": "0.3.9",
+    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.3.9/Panamundo-linux-x86_64.tar.gz",
+    "sha256": "1fca736a738896aab843d4ae4f368add047b0b70e34fb5526ed55f311ce6681f",
+    "size": 117164098,
+    "full_required": true
   }
 }
