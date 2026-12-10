@@ -1,18 +1,18 @@
 {
-  "version": "0.4.1",
-  "notes": "Panamundo 0.4.1",
+  "version": "0.4.2",
+  "notes": "Panamundo 0.4.2",
   "windows": {
-    "version": "0.4.1",
-    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.4.1/Panamundo-Setup-0.4.1.exe",
-    "sha256": "c815cffa2bdd610bf948a9bb97eaff5a5e26b61ccbd3d25d25630222aebba657",
-    "size": 24996539,
+    "version": "0.4.2",
+    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.4.2/Panamundo-Setup-0.4.2.exe",
+    "sha256": "eeb63c0542669fd4a9dea44b39bd0f326ed423e81e7a0741d83e32953fdb04a7",
+    "size": 25006322,
     "full_required": true
   },
   "linux": {
-    "version": "0.4.1",
-    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.4.1/Panamundo-linux-x86_64.tar.gz",
-    "sha256": "1eb643a31b8a018de63a7e024a3e93cc6fe6adb8ab7c1053f05e332212e6e093",
-    "size": 117176228,
+    "version": "0.4.2",
+    "url": "https://github.com/Darkson17/panamundo-web/releases/download/launcher-0.4.2/Panamundo-linux-x86_64.tar.gz",
+    "sha256": "12a81fbcccce300ad670bdc02b7b52a25eb2fd0d2bd56edb447419ddcc0a408a",
+    "size": 117171156,
     "full_required": true
   }
 }

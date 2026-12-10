@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.10-1"
+    "version": "2026.12.10-2"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -2002,13 +2002,6 @@
       "source": "modrinth"
     },
     {
-      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
-      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
-      "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
-      "size": 4918442,
-      "source": "modrinth"
-    },
-    {
       "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
       "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/uWr2aTW9/watut-neoforge-1.21.0-1.2.7.jar",
       "sha512": "b96bd6146344a86e4ad45fd4c274a15f0e146bcc13747940f8b9f0ea21c8ea8bca4d005444f2bf8082f29ec7ad1ce03507764ddfbdda64ac9284d8ac400b44c5",
@@ -2266,6 +2259,10 @@
   "news": [
     {
       "date": "2026-12-10",
+      "text": "Se quitó el chat de voz (Simple Voice Chat): ahora hablamos por Discord. Pack actualizado sin ese mod."
+    },
+    {
+      "date": "2026-12-10",
       "text": "Las novedades se actualizan solas; en Inicio, Servidor va debajo de Perfil recomendado y hay más espacio entre bloques."
     },
     {
@@ -2274,7 +2271,7 @@
     },
     {
       "date": "2026-12-10",
-      "text": "Mods nuevos en el servidor: dragones de Ice and Fire, el mar de Aquamirae, la dimensión Twilight Forest y chat de voz por proximidad (Simple Voice Chat, tecla V)."
+      "text": "Mods nuevos en el servidor: dragones de Ice and Fire, el mar de Aquamirae y la dimensión Twilight Forest. El chat de voz se quitó: hablamos por Discord."
     },
     {
       "date": "2026-12-08",
