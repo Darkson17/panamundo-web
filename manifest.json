@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.08-1"
+    "version": "2026.12.10-1"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -312,6 +312,13 @@
       "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/AsQ0Y2G9/Highlighter-1.21-neoforge-1.1.11.jar",
       "sha512": "41e1d2b3f73cf81b94563f04877528d0076672f95a456e959ca8f72162c8803bb9cf5ad540d1fbd15642a1d974bf11362a6b161003cd0853de050a443458a13b",
       "size": 30417,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/IceAndFireCE-2.0-beta.15-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/VpmCsizY/versions/I4Sg9ofE/IceAndFireCE-2.0-beta.15-1.21.1-neoforge.jar",
+      "sha512": "266125f3a56ec311ee3a8f780cd6123fc58f2769ac1784acb7ebf1ad4f520f01dcd0fedf294342f160d774e2aa194a298b3451d638545be37b75007ead2b2d66",
+      "size": 20933691,
       "source": "modrinth"
     },
     {
@@ -791,6 +798,13 @@
       "source": "modrinth"
     },
     {
+      "path": "mods/aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/lKu7coya/aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "sha512": "90fe46c41a0f44b1cdc64cf59e4000b7e20af3edbde8695b5c1350fe044123f02f6ba1f2b50f435bd1e12c5587a21be3cf77f078060a2029a943f8da6d9f9395",
+      "size": 26105694,
+      "source": "modrinth"
+    },
+    {
       "path": "mods/architectury-13.0.8-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/ZxYGwlk0/architectury-13.0.8-neoforge.jar",
       "sha512": "65e3664953385d880320dd6bb818bcb96d361c07c53e2a7f65e64c6a47720ee26b233224ae9cad465ef0b2bbaefdaf30fb0175a983cecd91de058817d6fcf57e",
@@ -1218,6 +1232,13 @@
       "source": "modrinth"
     },
     {
+      "path": "mods/fragmentum-5.6.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/7eF6sqOL/fragmentum-5.6.0%2B1.21.1-neoforge.jar",
+      "sha512": "08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6",
+      "size": 8066262,
+      "source": "modrinth"
+    },
+    {
       "path": "mods/friendsandfoes-neoforge-4.0.5+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/GrssH563/friendsandfoes-neoforge-4.0.5%2Bmc1.21.1.jar",
       "sha512": "cdff138cede33bd54720c33e1c0c9a6360a41897c1432b3896f5fd1bd3d8226f347692bc87a081a18c90d6e8e6ebac20291dafbf9fc0fea1c301cc326fc51759",
@@ -1274,10 +1295,10 @@
       "source": "modrinth"
     },
     {
-      "path": "mods/geckolib-neoforge-1.21.1-4.7.5.1.jar",
-      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/QEqpUJ1G/geckolib-neoforge-1.21.1-4.7.5.1.jar",
-      "sha512": "0cb7c45ce6aaf8b04e6490db20b0187d2e8cb622fb72ea15fee7476f2600e96ef7cbdef4c96a620dc30f818698605d3969b5145a6c317456befb9862154b6c6f",
-      "size": 592730,
+      "path": "mods/geckolib-neoforge-1.21.1-4.8.4.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/gFmrC8Ru/geckolib-neoforge-1.21.1-4.8.4.jar",
+      "sha512": "340d96149a04c57c09485f5b1c69e7f8ec3b68223c618e38b7d84c58f4280dcba3d0e9480b8fc79735d9ef5fd7da5fc8f3081d575bf4bbcd2c44b6dcf21d98c0",
+      "size": 622582,
       "source": "modrinth"
     },
     {
@@ -1362,6 +1383,13 @@
       "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/zRGLFYRx/jei-1.21.1-neoforge-19.21.2.313.jar",
       "sha512": "5471af1d28798b45a7bcb1bff7b40bf7208280790d277f189dfd2d7cf47e9fc2686477119fbb9eb1fe6af86f3192cf837882ac440d057a2329b0d0e4934f7e47",
       "size": 1450209,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/jupiter-2.3.7-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/XbiLGMMU/versions/Jpcw76rq/jupiter-2.3.7-1.21.1-neoforge.jar",
+      "sha512": "b91665a0e7e74d7bfdc3903a297bc97477fdeea49c43e03f1de000cbb09422bf35d06a6f67a68c36029be23cd35b753770354967f25b8f09473654ea85473ee0",
+      "size": 278988,
       "source": "modrinth"
     },
     {
@@ -1918,10 +1946,24 @@
       "source": "host"
     },
     {
+      "path": "mods/twilightforest-1.21.1-4.8.3344-universal.jar",
+      "url": "files/mods/twilightforest-1.21.1-4.8.3344-universal.jar",
+      "sha512": "8cba198274c5a977402b00828a29afb91293b566e996eadd82f6d1bcb20e55c67da8088c2c0d6da9bebc434e3e21dc2f7eb4e8c1111f2d6b80ef61d5e54def45",
+      "size": 27154124,
+      "source": "host"
+    },
+    {
       "path": "mods/txnilib-neoforge-1.0.24-1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/M1CyD3Uu/txnilib-neoforge-1.0.24-1.21.1.jar",
       "sha512": "656cd5746fe1b3a2cc7c516619d9f88556f37387e672bb0f362c8aecefc6f1d06705d3a84564c8779856fbbf69fee67b6038a24ffcf46f36f2c478a1aff43a57",
       "size": 6276522,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/uranus-2.4.1-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/3Acxy864/versions/1YdU56pR/uranus-2.4.1-1.21.1-neoforge.jar",
+      "sha512": "bb7119fc18ed36095daa8dc0caffd5c5c3357ff1bae0ffce4edbab965d8a57a0fb7c63b7e07c1c790ffa4477a4cfc7625b0b23214b9ec7c5cfa10b7f0caa89b7",
+      "size": 847732,
       "source": "modrinth"
     },
     {
@@ -1957,6 +1999,13 @@
       "url": "https://cdn.modrinth.com/data/z13R7Et1/versions/9331fSfU/visuality-forge-2.0.5.jar",
       "sha512": "05f03f92611578554d53e3fc3f766c6525329e249f51926b34e327034e76f14f0b92f371b1eb1d0c983abcf2bf3b6b36763d9f9e7dba42bca4b739204a786224",
       "size": 112796,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
+      "size": 4918442,
       "source": "modrinth"
     },
     {
@@ -2215,6 +2264,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-10",
+      "text": "Las novedades se actualizan solas; en Inicio, Servidor va debajo de Perfil recomendado y hay más espacio entre bloques."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "La rueda del ratón ya no cambia opciones por error; nuevo apartado Launcher con tamaño de la interfaz; Cambiar nombre con el estilo de Panamundo; Inicio reorganizado y la barra de JUGAR muestra lo que elegiste."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Mods nuevos en el servidor: dragones de Ice and Fire, el mar de Aquamirae, la dimensión Twilight Forest y chat de voz por proximidad (Simple Voice Chat, tecla V)."
+    },
     {
       "date": "2026-12-08",
       "text": "Arreglo del menú de Gráficos y Distant Horizons: Quitamos sodiumoptionsmodcompat, que cerraba el juego al abrir Opciones > Gráficos. Añadimos Distant Horizons (paisaje lejano) con distancia moderada; se puede ajustar desde su botón en Opciones."
