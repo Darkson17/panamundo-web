@@ -2301,6 +2301,10 @@
   "news": [
     {
       "date": "2026-12-11",
+      "text": "Arreglos: el botón Guardar skin vuelve a verse, el primer arranque tras actualizar ya no se cuelga, el avatar ya no se cambia solo con la skin, nueva opción Carpeta del juego en Opciones y el launcher recuerda su carpeta de datos."
+    },
+    {
+      "date": "2026-12-11",
       "text": "Mods nuevos: viajes al espacio con Ad Astra y meteoritos con Oh My, Meteors!. Pack actualizado."
     },
     {
