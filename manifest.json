@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.11-1"
+    "version": "2026.12.11-2"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -1687,13 +1687,6 @@
       "source": "modrinth"
     },
     {
-      "path": "mods/ohmymeteors-1.6.2+1.21+neo.jar",
-      "url": "https://cdn.modrinth.com/data/O9ayDkK0/versions/4FK2EYed/ohmymeteors-1.6.2%2B1.21%2Bneo.jar",
-      "sha512": "42cfc0ceee68c9da3c38ddfffde6b8511033e2f36b9c1278298e9e12f0ffa23c027f1c4268a99473512f77cdbe7a06bb1dc5c15e8b6f77ec7f5ca4962ab108a6",
-      "size": 1345040,
-      "source": "modrinth"
-    },
-    {
       "path": "mods/opacpvp-neoforge-1.0.0-1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/xcparckV/versions/Kxr39gAB/opacpvp-neoforge-1.0.0-1.21.1.jar",
       "sha512": "c4fa8e3239dfb5ad385f943b7dbc0d2789a597a7e56bc6b00c61db3ecc2284d94d014185ce4339fc44792a650b8d6d8880050e4d76fadb1a5e3188d3db20af60",
@@ -2309,6 +2302,10 @@
     {
       "date": "2026-12-11",
       "text": "Mods nuevos: viajes al espacio con Ad Astra y meteoritos con Oh My, Meteors!. Pack actualizado."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Se quitó Oh My, Meteors!: tumbaba el servidor al chocar con las protecciones de terreno. Ad Astra sigue igual."
     },
     {
       "date": "2026-12-11",
