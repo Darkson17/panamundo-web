@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.10-3"
+    "version": "2026.12.11-1"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -735,6 +735,13 @@
       "source": "modrinth"
     },
     {
+      "path": "mods/adastra-1.21.1-1.16.26-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar",
+      "sha512": "be346a4fa3dc9e26528b6eef597cff90d52e86c9fa46ab2069c41967e2a57338e6d5f780ff8e80a8823e3199049f1e4e8ca13ddfa5292b65df75e4ee16f71ddf",
+      "size": 7301791,
+      "source": "modrinth"
+    },
+    {
       "path": "mods/adorabuild-structures-2.10.1-neoforge-1.21.3.jar",
       "url": "https://cdn.modrinth.com/data/rYlnn25U/versions/9B5xYkkN/adorabuild-structures-2.10.1-neoforge-1.21.3.jar",
       "sha512": "14f688ec569764535e367cbafbadee86e4072d4a937602569ffc613c612ddfc958151d8e04cee6e852a0b950b68041f4cdcd7c15247e3cd6e1ac8c5a48b8ee3d",
@@ -991,6 +998,13 @@
       "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/f0FgfKAZ/comforts-neoforge-9.0.4%2B1.21.1.jar",
       "sha512": "c1fcb536f1a311876c09c9b42b43f599115bcd14bbbbc22d56c5ba8ec72f9e32d84661f0f2f1abbfa19d085f3798ce471b3d89e396f1656a2c57edf2ec8cc3dd",
       "size": 422519,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+      "sha512": "e4e2a7bc066c9032c0172428b1012fdd3b0dfcb75ee11bf044db61318906b61d3dbd0ff84a4f4b50403da5fdad4b349d65e02d4be48c55551f0da7ed993e27ff",
+      "size": 309860,
       "source": "modrinth"
     },
     {
@@ -1673,6 +1687,13 @@
       "source": "modrinth"
     },
     {
+      "path": "mods/ohmymeteors-1.6.2+1.21+neo.jar",
+      "url": "https://cdn.modrinth.com/data/O9ayDkK0/versions/4FK2EYed/ohmymeteors-1.6.2%2B1.21%2Bneo.jar",
+      "sha512": "42cfc0ceee68c9da3c38ddfffde6b8511033e2f36b9c1278298e9e12f0ffa23c027f1c4268a99473512f77cdbe7a06bb1dc5c15e8b6f77ec7f5ca4962ab108a6",
+      "size": 1345040,
+      "source": "modrinth"
+    },
+    {
       "path": "mods/opacpvp-neoforge-1.0.0-1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/xcparckV/versions/Kxr39gAB/opacpvp-neoforge-1.0.0-1.21.1.jar",
       "sha512": "c4fa8e3239dfb5ad385f943b7dbc0d2789a597a7e56bc6b00c61db3ecc2284d94d014185ce4339fc44792a650b8d6d8880050e4d76fadb1a5e3188d3db20af60",
@@ -2285,6 +2306,14 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-11",
+      "text": "Mods nuevos: viajes al espacio con Ad Astra y meteoritos con Oh My, Meteors!. Pack actualizado."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Viajes al espacio y meteoritos: Ad Astra (cohetes, la Luna, Marte, Venus, Mercurio y Glacio) y Oh My, Meteors! (meteoritos que caen del cielo con estructuras)."
+    },
     {
       "date": "2026-12-10",
       "text": "Se quitó el chat de voz (Simple Voice Chat): ahora hablamos por Discord. Pack actualizado sin ese mod."
