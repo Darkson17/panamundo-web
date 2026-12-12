@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.11-2"
+    "version": "2026.12.11-3"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -1575,6 +1575,13 @@
       "source": "modrinth"
     },
     {
+      "path": "mods/meteor_with_x-1.0.0.jar",
+      "url": "files/mods/meteor_with_x-1.0.0.jar",
+      "sha512": "db9f3b66fdc984afafce2306a3959ed95279c2ad78a6a86583a694c7b33cb31a7782e101b9b4c8862540dc02d76a56f28e00ed90afe77822f5d58ebb55779141",
+      "size": 1299477,
+      "source": "host"
+    },
+    {
       "path": "mods/miningspeedtooltips-neoforge-1.0.0-1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/aMctJ87u/versions/P3hegEWT/miningspeedtooltips-neoforge-1.0.0-1.21.1.jar",
       "sha512": "6d5fcf9ad68437a46d9842c6db66c29ddd8a57bd6ebc9066bdf2e79a8dd24cd0d1c841330545f43f9379d23d8616817a55c2542771c8cec1a97731f2c850296b",
@@ -2305,7 +2312,11 @@
     },
     {
       "date": "2026-12-11",
-      "text": "Mods nuevos: viajes al espacio con Ad Astra y meteoritos con Oh My, Meteors!. Pack actualizado."
+      "text": "Ad Astra: viajes al espacio. Pack actualizado."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Vuelven los meteoritos con Meteor With X: meteoritos que caen del cielo, con criaturas espaciales."
     },
     {
       "date": "2026-12-11",
