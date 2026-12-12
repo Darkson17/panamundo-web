@@ -2308,6 +2308,10 @@
   "news": [
     {
       "date": "2026-12-11",
+      "text": "Los ajustes que cambias dentro del juego ya no se pisan, el tamaño de la interfaz se aplica al instante y el guardado de tus datos es más seguro."
+    },
+    {
+      "date": "2026-12-11",
       "text": "Arreglos: el botón Guardar skin vuelve a verse, el primer arranque tras actualizar ya no se cuelga, el avatar ya no se cambia solo con la skin, nueva opción Carpeta del juego en Opciones y el launcher recuerda su carpeta de datos."
     },
     {
