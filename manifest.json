@@ -2308,6 +2308,10 @@
   "news": [
     {
       "date": "2026-12-11",
+      "text": "La ventana del launcher se ajusta al tamaño de interfaz que elijas, al subirlo y al bajarlo."
+    },
+    {
+      "date": "2026-12-11",
       "text": "Los ajustes que cambias dentro del juego ya no se pisan, el tamaño de la interfaz se aplica al instante y el guardado de tus datos es más seguro."
     },
     {
