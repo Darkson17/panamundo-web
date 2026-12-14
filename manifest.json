@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.13-1"
+    "version": "2026.12.13-2"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -2322,13 +2322,20 @@
       "sha512": "2b13e5daf0e54d7d004a1fbdcfbd75909f32c83527df727f708106b7d5770b790d35facb2308b2fd63540f40c895ff4c7cc30916bb5e6c4934f06484fbaed16e",
       "size": 191190,
       "source": "modrinth"
+    },
+    {
+      "path": "mods/DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/aQ7h7gal/versions/X5oMCwaA/DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar",
+      "sha512": "ed5b4b1efb01611cd3f15e883b3ef65e2f6b09c616e7b827d933fffc8252d13c08455ffb918bc6899d20c19c4f91bb3897c662950ab76b4fb84f6a48e4dbc611",
+      "size": 13104042,
+      "source": "modrinth"
     }
   ],
   "extras": [
     {
       "url": "extras/config.zip",
-      "sha512": "64f3e0abcfe293596eca31a7208e3de232a238a5f3439086a00cb0ad194cf1e2ad81ac816b5dfd9bbe9f97802274b3caf41586c3c8bad672cc22d4fe7b312cf5",
-      "size": 32971842,
+      "sha512": "4ce3724104df5b5820d248e94c4904317726e8754abc082d1bce02a64f9bcbd2661705f5a38df2131ae15a41d02c2aeb8d36cd96ff1f6ecc0fd1bcab541fb1b0",
+      "size": 32972309,
       "dest": ".",
       "mode": "always"
     },
@@ -2341,6 +2348,10 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-13",
+      "text": "Nuevo mod: Dramatic Doors (puertas altas de 3 bloques y puertas cortas). Tres puertas iguales en columna dan dos puertas altas."
+    },
     {
       "date": "2026-12-13",
       "text": "Nuevos mods: Easy Hammers (martillos que pican 3x3), Decocraft (muebles y decoración) y ElevatorMod (ascensores: salta para subir, agáchate para bajar)."
