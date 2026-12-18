@@ -2,7 +2,7 @@
   "schema": 1,
   "pack": {
     "name": "Better MC (grupo)",
-    "version": "2026.12.13-2"
+    "version": "2026.12.17-1"
   },
   "minecraft": "1.21.1",
   "loader": {
@@ -522,13 +522,6 @@
       "url": "https://cdn.modrinth.com/data/LhK0LkWd/versions/4CtETbgv/ProPlacer-v21.1.0-1.21.1-NeoForge.jar",
       "sha512": "af7f995ea2e3b8f2bb6750f2dd5aa3764605a2071261652f4afb1220592e9beb02c21af2ab7afd7fd0e3ec0aa7e5a6dfb18cd3b43af4ce5b62feb07a26bd2572",
       "size": 58660,
-      "source": "modrinth"
-    },
-    {
-      "path": "mods/PuzzlesLib-v21.1.36-1.21.1-NeoForge.jar",
-      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/AcwAgaYA/PuzzlesLib-v21.1.36-1.21.1-NeoForge.jar",
-      "sha512": "83a97eca3da73d713da8e07da62e8c73fd573d4b73d60fe2e714ef73dd8d00fc737b34c8c253d5e0997708349af33e73d64b71b26791a52a5d9700b2c87ab49d",
-      "size": 1076281,
       "source": "modrinth"
     },
     {
@@ -2329,6 +2322,27 @@
       "sha512": "ed5b4b1efb01611cd3f15e883b3ef65e2f6b09c616e7b827d933fffc8252d13c08455ffb918bc6899d20c19c4f91bb3897c662950ab76b4fb84f6a48e4dbc611",
       "size": 13104042,
       "source": "modrinth"
+    },
+    {
+      "path": "mods/travelersbackpack-neoforge-1.21.1-10.1.43.jar",
+      "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/AhoYalvq/travelersbackpack-neoforge-1.21.1-10.1.43.jar",
+      "sha512": "2cb1571092a4a6700005a77b65b2fccaabf7f5b80979e25f6f41b9bdc4b06ef0249dbab255c9861ca22f3f9cc01ce1efacd6228dd79b8c7ddae58791d64be462",
+      "size": 1496493,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+      "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+      "size": 1451120,
+      "source": "modrinth"
+    },
+    {
+      "path": "mods/EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/ePv85y52/versions/AoOYPAOZ/EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+      "sha512": "2f99f87e8ebfbbb19aeb3e92844e24cb0d6f88c5aadc146779963a1a3276f1212debfd7461c740f313991ee2fcfc5046f1199fc7611976d618c5b204ce60e295",
+      "size": 200056,
+      "source": "modrinth"
     }
   ],
   "extras": [
@@ -2348,6 +2362,10 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-17",
+      "text": "Nuevos mods: Traveler's Backpack (mochilas en la espalda, con mejoras y tanques) y Enchanting Infuser (mesa para elegir encantamientos; la avanzada también repara con experiencia)."
+    },
     {
       "date": "2026-12-13",
       "text": "Nuevo mod: Dramatic Doors (puertas altas de 3 bloques y puertas cortas). Tres puertas iguales en columna dan dos puertas altas."
