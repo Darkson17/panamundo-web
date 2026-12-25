@@ -2363,6 +2363,10 @@
   ],
   "news": [
     {
+      "date": "2026-12-24",
+      "text": "El control de memoria ya usa la RAM real de tu PC desde el primer arranque y se evitó un posible cierre inesperado al abrir el launcher."
+    },
+    {
       "date": "2026-12-17",
       "text": "Nuevos mods: Traveler's Backpack (mochilas en la espalda, con mejoras y tanques) y Enchanting Infuser (mesa para elegir encantamientos; la avanzada también repara con experiencia)."
     },
