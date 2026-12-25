@@ -2364,6 +2364,10 @@
   "news": [
     {
       "date": "2026-12-24",
+      "text": "Puedes darle al juego toda la memoria de tu PC, y el launcher ya encuentra siempre tu carpeta de datos al abrirse solo tras instalar o actualizar en Windows."
+    },
+    {
+      "date": "2026-12-24",
       "text": "El control de memoria ya usa la RAM real de tu PC desde el primer arranque y se evitó un posible cierre inesperado al abrir el launcher."
     },
     {
